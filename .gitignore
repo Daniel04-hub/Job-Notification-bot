@@ -1,0 +1,27 @@
+# .gitignore — Files Git should never upload to GitHub
+# ─────────────────────────────────────────────
+# IMPORTANT: .env contains your secret tokens.
+# If it gets pushed to GitHub, anyone can steal your bots.
+# ─────────────────────────────────────────────
+
+# Secret tokens — never upload this
+.env
+
+# SQLite database — contains job history, no need to track in Git
+*.db
+
+# Python cache files — auto-generated, not needed
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folder — too large to upload
+venv/
+env/
+.venv/
+
+# Render.com and OS junk
+.render/
+.DS_Store
+Thumbs.db

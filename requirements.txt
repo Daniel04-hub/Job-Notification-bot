@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────
+# requirements.txt — All Python packages needed
+# Install with: pip install -r requirements.txt
+# ─────────────────────────────────────────────
+
+# HTTP requests — used to fetch web pages and call APIs
+requests==2.31.0
+
+# HTML parsing — used to extract job data from scraped pages
+beautifulsoup4==4.12.3
+
+# Better HTML parser (faster and more lenient than Python's default)
+lxml==5.2.1
+
+# Telegram bot library — used to send messages to Telegram
+python-telegram-bot==20.8
+
+# Job scheduling — runs scrapers on a timer (every 10 min, at 9:30 AM, etc.)
+APScheduler==3.10.4
+
+# Apify client — used to call the LinkedIn scraper via Apify cloud
+apify-client==1.8.0
+
+# Timezone support — needed for scheduling LinkedIn at correct local times
+pytz==2024.1
+
+# Loads .env file so you can store tokens locally during development
+python-dotenv==1.0.1
+
+# Async support — python-telegram-bot requires this
+httpx==0.26.0

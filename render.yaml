@@ -1,0 +1,32 @@
+# ─────────────────────────────────────────────
+# render.yaml — Render.com deployment config
+#
+# This tells Render how to run your bot:
+#   - It's a "background worker" (no web server needed)
+#   - Uses Python 3.12
+#   - Installs dependencies from requirements.txt
+#   - Starts main.py
+#   - Environment variables are set in Render dashboard
+# ─────────────────────────────────────────────
+
+services:
+  - type: worker
+    name: job-alert-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: NAUKRI_BOT_TOKEN
+        sync: false       # Set manually in Render dashboard
+      - key: INDEED_BOT_TOKEN
+        sync: false
+      - key: INTERNSHALA_BOT_TOKEN
+        sync: false
+      - key: LINKEDIN_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: APIFY_API_TOKEN
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.12.0"
